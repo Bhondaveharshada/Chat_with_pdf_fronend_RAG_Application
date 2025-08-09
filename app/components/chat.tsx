@@ -33,7 +33,7 @@ const handleSendChatMessage = async () => {
   setMessages((prev) => [...prev, { role: "user", content: message, documents: [] }]);
 
   try {
-    const res = await fetch(`http://localhost:8000/query`, {
+    const res = await fetch(`https://chatwithpdf-backend-0mw3.onrender.com/query`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

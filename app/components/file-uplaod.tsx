@@ -34,7 +34,7 @@ const FileUploadComponent: React.FC = () => {
           setIsUploading(true)
 
          try {
-           const response =  await fetch('http://localhost:8000/upload/pdf', {
+           const response =  await fetch('https://chatwithpdf-backend-0mw3.onrender.com/upload/pdf', {
             method: 'POST',
             body: formData,
           });
